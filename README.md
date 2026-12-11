@@ -1,9 +1,12 @@
-# NLP Text Analytics Pipelines
+# NLP Text Analytics Pipeline
 
-Natural Language Processing (NLP) pipeline in Python for text normalization and stemming, developed for the Text Analytics & Sentiment Analysis module (Group 36).
+A Python Natural Language Processing (NLP) pipeline for text normalization, tokenization, and stemming.
 
-## Contents
-- `stemming.py` — Python script for text normalization and stemming.
+## Project Structure
+- `stemming.py` — Text preprocessing and stemming pipeline
 
-## Credits
-Developed as a group project (Group 36) for the Text Analytics & Sentiment Analysis module.
+## Tech Stack
+- Python 3, NLTK / NLP Libraries
+
+## Team
+Developed collaboratively by Group 36.
