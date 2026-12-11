@@ -1,10 +1,9 @@
 # NLP Text Analytics Pipelines
 
-Dynamic Natural Language Processing (NLP) pipelines built in Python (NLTK, regex) for robust text analytics.
+Natural Language Processing (NLP) pipeline in Python for text normalization and stemming, developed for the Text Analytics & Sentiment Analysis module (Group 36).
 
-## Features
-* Text normalization, custom stemming algorithms, and Part-of-Speech (POS) tagging.
-* Smoothed and unsmoothed bigram language metrics to model sentence probabilities.
-* Statistical corpus analytics.
+## Contents
+- `stemming.py` — Python script for text normalization and stemming.
 
-*Academic Project - Year 3*
+## Credits
+Developed as a group project (Group 36) for the Text Analytics & Sentiment Analysis module.
